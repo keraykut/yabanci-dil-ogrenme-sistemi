@@ -33,4 +33,4 @@ Deneme hesapları, testlerin çalıştırılması ve normalizasyon açıklaması
 
 ## Geliştiren
 
-Kerem Aykut, kodun hazırlanmasında yapay zekâ desteği alınmıştır.
+Kerem Aykut (iki kişilik ekip projesi). Kodun hazırlanmasında yapay zekâ desteği alınmıştır.
